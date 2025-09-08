@@ -229,6 +229,59 @@
 // var final = cash + item + modeofpayment;
 // console.log(final);
 
+
+
+// 8
+
+// var totalmarks = 980;
+// var marksobtained = 804;
+
+// var percentage = marksobtained / totalmarks  *100
+
+// document.write("total marks",totalmarks ,"<br>" ,",marksobtained",marksobtained ,"<br>","percentage",percentage )
+
+// 9
+
+// var dollars = 104.80;
+// var riyal = 28;
+
+
+// var currency = 10 * dollars + 25*riyal
+// alert(currency) ;
+
+// 10
+
+// var num = 5;
+// var operation = num +5 *10 /2;
+// alert(operation) 
+
+// 11
+// var birth = +prompt("enter ur birth year")
+// var  year =2025;
+// var result = year - birth
+// alert(result)
+
+
+// 12
+
+// var radius = +prompt("enter  the radius")
+// var circum = 2* Math.PI *radius;
+// var area = Math.PI * radius *radius;
+
+
+// document.write("circum is ",circum,"<br>","area is",area)
+
+
+// 13
+
+// var snack = "lays";
+// var age = 17;
+// var maxage = 50;
+// var amount =100;
+
+// document.write ("fav snack ",snack,"<br> current age",age,"<br>maximu age",maxage,"<br> amount of snack per day :3","<br> you will need 150 lays to last u until the ripe of old age of 50")
+
+
 // chap6_9
 
 // var a = 10;
